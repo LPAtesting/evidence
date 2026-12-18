@@ -183,3 +183,9 @@ figure.chart figcaption { font-size: .82rem; color: #5d5a54; font-weight: 700; t
 ul.task-list, ul.contains-task-list { list-style: none; padding-left: .2em; }
 input[type=checkbox] { width: 1.05em; height: 1.05em; accent-color: var(--teal); margin-right: .5em; vertical-align: -2px; }
 footer.foot { max-width: 1180px; margin: 0 auto; padding: 18px 16px 40px; color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line); }
+
+/* NotebookLM video overview */
+figure.vid { margin: 1.2em 0 1.6em; background: var(--card); border: 2px solid var(--line2); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
+figure.vid video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+figure.vid figcaption { padding: 8px 14px; font-size: .86rem; color: var(--ink2); }
+figure.vid figcaption b { color: var(--teal, var(--accent)); }
